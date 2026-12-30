@@ -4,3 +4,5 @@ style.src.css
 build.py
 char_map.json
 requirements.txt
+# 构建时下载的底字（Inter），仅本地保留
+fonts-src/
